@@ -692,7 +692,7 @@ int latin_solver_diff_set(struct latin_solver *solver,
     } else {
         /*
          * Row-vs-column set elimination on a single number
-         * (much tricker for a human to do!)
+         * (much trickier for a human to do!)
          */
         for (n = 1; n <= o; n++) {
             ret = latin_solver_set(solver, scratch, cubepos(0,0,n), o*o, o
